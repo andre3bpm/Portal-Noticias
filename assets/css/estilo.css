@@ -263,3 +263,53 @@ body {
     background-position: center;
     background-size: cover;
 }
+
+/* ===== Ajustes responsivos (celular e telas menores) ===== */
+@media (max-width: 800px) {
+    .topo, .topoint, .topoleft, .toporight {
+        height: auto;
+        float: none;
+        width: 100%;
+        text-align: center;
+    }
+    .topoleft li {
+        float: none;
+        display: inline-block;
+    }
+    .toporight input, .toporight a {
+        float: none;
+        vertical-align: middle;
+    }
+    .topo2, .topo2int {
+        height: auto;
+        text-align: center;
+    }
+    .logo {
+        float: none;
+        margin: 5px auto;
+    }
+    .topo2 .banner {
+        display: none;
+    }
+    .menu {
+        height: auto;
+    }
+    .menu li {
+        float: none;
+        display: inline-block;
+    }
+    .ultnoticiasarea {
+        height: auto;
+    }
+    .leftside, .rightside {
+        float: none;
+        width: 100%;
+        margin-left: 0;
+    }
+    .slideshow, .slideshowarea, .slide {
+        height: 220px;
+    }
+    .widget_conteudo img, .widget_conteudo iframe {
+        max-width: 100%;
+    }
+}
